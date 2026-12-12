@@ -2,7 +2,6 @@
 
 AI & Data Science engineering student (4th year) at ENSIA, Algiers.
 I work on NLP for Arabic and Algerian Darija, and on applied ML systems that run in production or on the edge.
-Looking for a final-year research internship (2027-2028) in NLP or applied ML.
 
 ## Selected projects
 - **Driver Fatigue & Compliance Detection** — real-time driver monitoring on a Raspberry Pi 4 CPU (face mesh, gaze, seatbelt/phone/smoking detection). Industrial project with Qareeb.
@@ -13,7 +12,6 @@ Looking for a final-year research internship (2027-2028) in NLP or applied ML.
 
 ## Highlights
 - 3rd place, FORSA Hackathon (Algérie Télécom, 60+ teams) · 3rd place, AI Fest (GDG)
-- Top 10% of my class at ENSIA for three consecutive years
 - Data/AI internship, BNP Paribas El Djazaïr (2026): cafeteria demand forecasting
 
 ## Stack
